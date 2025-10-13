@@ -12,3 +12,8 @@
 - POS uses QuaggaJS (camera) for barcode scanning and works best on mobile Chrome.
 - JsBarcode can be used to render barcodes in product pages.
 - Change the admin password after first login.
+
+# 👩‍💻 Developer
+Rhon Jon G. Romero 
+📫 ejromero294@gmail.com 
+💼 (https://github.com/Git-branches)
